@@ -1,0 +1,5 @@
+strategy,pnl,pnl_realised,pnl_open_mtm,max_abs_inventory,units_filled
+FixedSpread,-421.3555897,-4,-417.3555897,38,330
+InventorySkew,392.543274,388,4.543273956,4,327
+AvellanedaStoikov,476.543274,473,3.543273956,6,379
+AdaptiveAS (oracle),432,432,0,6,358

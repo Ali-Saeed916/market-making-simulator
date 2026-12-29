@@ -1,0 +1,17 @@
+model,phi,n_informed_orders,n_market_orders,informed_share_of_orders
+always trades,0,0,2499.055,0
+always trades,0.15,375.205,2499.055,0.1501387524
+always trades,0.3,751.06,2499.055,0.3005376032
+always trades,0.45,1125.01,2499.055,0.4501741658
+always trades,0.6,1500.755,2499.055,0.600529
+always trades,0.75,1874.74,2499.055,0.7501795679
+always trades,0.9,2250.04,2499.055,0.9003563347
+always trades,1,2499.055,2499.055,1
+trades only at a profit,0,0,2499.055,0
+trades only at a profit,0.15,257.8422222,2381.692222,0.1082600933
+trades only at a profit,0.3,486.2555556,2234.250556,0.2176369854
+trades only at a profit,0.45,692.8483333,2066.893333,0.3352124283
+trades only at a profit,0.6,888.9766667,1887.276667,0.4710367496
+trades only at a profit,0.75,1081.021111,1705.336111,0.6339050138
+trades only at a profit,0.9,1276.772222,1525.787222,0.8367957233
+trades only at a profit,1,1408.934444,1408.934444,1

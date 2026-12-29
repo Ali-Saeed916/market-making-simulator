@@ -1,0 +1,57 @@
+model,strategy,phi,mean_diff,mean_lo,mean_hi,mean_seeds_required
+always trades,FixedSpread,0.15,-221.9332756,-285.6497681,-158.2167832,33.68219316
+always trades,FixedSpread,0.3,-326.2276255,-416.2016491,-236.2536019,31.08381408
+always trades,FixedSpread,0.45,-425.5293609,-530.5984368,-320.460285,24.91335699
+always trades,FixedSpread,0.6,-496.6283296,-615.7507631,-377.5058962,23.51070336
+always trades,FixedSpread,0.75,-546.7947465,-681.0797653,-412.5097278,24.64608544
+always trades,FixedSpread,0.9,-567.581972,-704.8336845,-430.3302595,23.89570493
+always trades,FixedSpread,1,-591.7275076,-735.5078155,-447.9471997,24.12663697
+always trades,InventorySkew,0.15,-47.34280481,-56.32184976,-38.36375986,14.69920381
+always trades,InventorySkew,0.3,-83.68661857,-94.37735115,-72.99588598,6.668749137
+always trades,InventorySkew,0.45,-100.2858756,-112.2447012,-88.32705006,5.810841221
+always trades,InventorySkew,0.6,-119.392459,-132.3867615,-106.3981566,4.840538035
+always trades,InventorySkew,0.75,-130.8267813,-143.9269829,-117.7265797,4.097360099
+always trades,InventorySkew,0.9,-123.7156333,-137.1101764,-110.3210902,4.790139168
+always trades,InventorySkew,1,-133.600454,-146.8515514,-120.3493566,4.020030157
+always trades,AvellanedaStoikov,0.15,-45.91167641,-54.73845831,-37.08489452,15.10427825
+always trades,AvellanedaStoikov,0.3,-78.52406915,-89.45999624,-67.58814207,7.925872951
+always trades,AvellanedaStoikov,0.45,-106.917526,-119.3286746,-94.50637743,5.506398464
+always trades,AvellanedaStoikov,0.6,-129.1922909,-142.3979022,-115.9866796,4.269581494
+always trades,AvellanedaStoikov,0.75,-139.5400368,-152.9627038,-126.1173698,3.781128661
+always trades,AvellanedaStoikov,0.9,-143.7641536,-158.4865211,-129.0417862,4.285441488
+always trades,AvellanedaStoikov,1,-151.0540467,-165.428173,-136.6799204,3.700323301
+always trades,AdaptiveAS (oracle),0.15,-30.38,-37.53896409,-23.22103591,22.6916626
+always trades,AdaptiveAS (oracle),0.3,-58.655,-67.33108031,-49.97891969,8.940844406
+always trades,AdaptiveAS (oracle),0.45,-81.24,-90.95005056,-71.52994944,5.837738558
+always trades,AdaptiveAS (oracle),0.6,-99.485,-109.710792,-89.25920804,4.317379107
+always trades,AdaptiveAS (oracle),0.75,-110.185,-120.9016373,-99.46836274,3.865570493
+always trades,AdaptiveAS (oracle),0.9,-115.44,-127.2932709,-103.5867291,4.308293439
+always trades,AdaptiveAS (oracle),1,-119.635,-130.9451568,-108.3248432,3.652264613
+trades only at a profit,FixedSpread,0.15,-321.507453,-386.6249362,-256.3899698,16.76311063
+trades only at a profit,FixedSpread,0.3,-565.43881,-653.0835367,-477.7940833,9.817973211
+trades only at a profit,FixedSpread,0.45,-729.6405686,-817.7146314,-641.5665059,5.954147679
+trades only at a profit,FixedSpread,0.6,-867.6582935,-958.5525751,-776.7640118,4.484532411
+trades only at a profit,FixedSpread,0.75,-939.0432237,-1035.078792,-843.0076552,4.274000264
+trades only at a profit,FixedSpread,0.9,-968.1190141,-1071.503076,-864.7349517,4.660056427
+trades only at a profit,FixedSpread,1,-997.643364,-1100.146646,-895.1400823,4.313863426
+trades only at a profit,InventorySkew,0.15,-128.6429292,-137.8472814,-119.4385769,2.091973169
+trades only at a profit,InventorySkew,0.3,-251.4952279,-261.9832268,-241.007229,0.7106688147
+trades only at a profit,InventorySkew,0.45,-362.3841279,-374.289046,-350.4792097,0.4410176591
+trades only at a profit,InventorySkew,0.6,-454.2707734,-467.6356479,-440.9058989,0.3537053804
+trades only at a profit,InventorySkew,0.75,-524.0333625,-538.561459,-509.505266,0.3140805502
+trades only at a profit,InventorySkew,0.9,-567.9111062,-582.8741894,-552.948023,0.2836762289
+trades only at a profit,InventorySkew,1,-588.2532949,-603.6632777,-572.843312,0.280425215
+trades only at a profit,AvellanedaStoikov,0.15,-126.5254637,-135.8347495,-117.216178,2.21216919
+trades only at a profit,AvellanedaStoikov,0.3,-251.5877486,-262.2427545,-240.9327427,0.7329424857
+trades only at a profit,AvellanedaStoikov,0.45,-365.2344022,-377.1806354,-353.2881691,0.4371798195
+trades only at a profit,AvellanedaStoikov,0.6,-465.2340695,-478.3343968,-452.1337422,0.3240132417
+trades only at a profit,AvellanedaStoikov,0.75,-543.9987681,-558.3218879,-529.6756482,0.2832832576
+trades only at a profit,AvellanedaStoikov,0.9,-591.9083081,-606.945241,-576.8713753,0.2637249005
+trades only at a profit,AvellanedaStoikov,1,-617.3661207,-633.2779841,-601.4542574,0.2714550857
+trades only at a profit,AdaptiveAS (oracle),0.15,-106.625,-113.9684627,-99.28153728,1.938318716
+trades only at a profit,AdaptiveAS (oracle),0.3,-221.055,-229.572127,-212.537873,0.606634415
+trades only at a profit,AdaptiveAS (oracle),0.45,-323.905,-333.2336977,-314.5763023,0.3389598222
+trades only at a profit,AdaptiveAS (oracle),0.6,-417.72,-428.1169402,-407.3230598,0.253152396
+trades only at a profit,AdaptiveAS (oracle),0.75,-490.745,-502.0626797,-479.4273203,0.2173424285
+trades only at a profit,AdaptiveAS (oracle),0.9,-540.23,-552.0765192,-528.3834808,0.1965013859
+trades only at a profit,AdaptiveAS (oracle),1,-565.265,-577.6981296,-552.8318704,0.1976961528

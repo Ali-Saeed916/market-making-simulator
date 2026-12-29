@@ -1,0 +1,193 @@
+{
+  "experiment": "showcase",
+  "title": "Single-session figures",
+  "question": "What does one session look like for each strategy?",
+  "command": "python -m mmsim run all --out outputs",
+  "started_utc": "2026-11-16T20:21:40+00:00",
+  "runtime_seconds": 2.13,
+  "sessions_simulated": 4,
+  "seeds": {
+    "first": 7,
+    "last": 7,
+    "count": 1,
+    "list": [
+      7
+    ]
+  },
+  "config": {
+    "flow": {
+      "n_steps": 10000,
+      "dt": 1.0,
+      "burn_in_steps": 500,
+      "initial_price": 100000,
+      "sigma": 0.3,
+      "mu": 0.25,
+      "phi": 0.3,
+      "market_order_sizes": {
+        "sizes": [
+          1,
+          2,
+          3,
+          5,
+          10,
+          20
+        ],
+        "probs": [
+          0.5958590243526385,
+          0.21066797837547543,
+          0.11467312270302121,
+          0.05329525133836809,
+          0.01884271681320075,
+          0.0066619064172960115
+        ]
+      },
+      "informed_selective": false,
+      "background_intensity": 0.07,
+      "background_decay": 0.1,
+      "background_max_distance": 30,
+      "background_sizes": {
+        "sizes": [
+          1,
+          2,
+          3,
+          5
+        ],
+        "probs": [
+          0.6114539263674482,
+          0.21618160885878127,
+          0.11767436299509994,
+          0.054690101778670605
+        ]
+      },
+      "background_cancel_hazard": 0.01,
+      "background_anchor_weight": 0.15,
+      "jump_probability": 0.0,
+      "jump_min_size": 25.0,
+      "jump_tail_exponent": 3.0,
+      "jump_window": [
+        0.2,
+        0.8
+      ]
+    },
+    "maker": {
+      "inventory_limit": 10
+    },
+    "analysis": {
+      "markout_horizons": [
+        1,
+        10,
+        100,
+        1000
+      ],
+      "ci_level": 0.95,
+      "power": 0.8,
+      "n_bootstrap": 2000,
+      "bootstrap_seed": 20261116,
+      "tail_quantile": 0.05
+    },
+    "strategy_defaults": {
+      "sigma": 0.3,
+      "k": 0.65,
+      "gamma": 0.001,
+      "half_spread": 2.0,
+      "quote_size": 2,
+      "inventory_limit": 10,
+      "flatten_fraction": 0.05,
+      "estimator": {
+        "sigma_sample_every": 25,
+        "sigma_halflife": 3000.0,
+        "sigma_prior_weight": 1000.0,
+        "k_halflife": 400.0,
+        "k_prior_weight": 50.0,
+        "k_min": 0.02,
+        "k_max": 5.0
+      }
+    },
+    "experiment": {
+      "n_seeds": 200,
+      "base_seed": 0,
+      "half_spread_grid": [
+        0.5,
+        1.0,
+        1.5,
+        2.0,
+        2.5,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        8.0,
+        10.0,
+        14.0
+      ],
+      "gamma_grid": [
+        0.0,
+        1e-05,
+        3e-05,
+        0.0001,
+        0.0003,
+        0.001,
+        0.003,
+        0.01
+      ],
+      "frontier_half_spreads": [
+        1.0,
+        1.5,
+        2.0,
+        3.0,
+        4.0,
+        6.0
+      ],
+      "phi_grid": [
+        0.0,
+        0.15,
+        0.3,
+        0.45,
+        0.6,
+        0.75,
+        0.9,
+        1.0
+      ],
+      "phi_half_spread_grid": [
+        0.5,
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        6.0
+      ],
+      "jump_seed_multiple": 2,
+      "jump_probability": 1.0,
+      "prior_misspecification": 2.0,
+      "trace_seeds": 3,
+      "showcase_seed": 7,
+      "showcase_window": [
+        4000,
+        4600
+      ],
+      "calibration_sessions": 30,
+      "calibration_base_seed": 1000000
+    }
+  },
+  "environment": {
+    "mmsim": "1.0.0",
+    "python": "3.13.9",
+    "numpy": "2.3.5",
+    "pandas": "2.3.3",
+    "matplotlib": "3.10.6",
+    "platform": "Windows-11-10.0.26200-SP0"
+  },
+  "outputs": {
+    "tables": {
+      "sessions": "sessions.csv"
+    },
+    "figures": [
+      "session_fixedspread.png",
+      "session_inventoryskew.png",
+      "session_avellanedastoikov.png",
+      "session_adaptiveas_oracle.png"
+    ],
+    "summary": "summary.md"
+  },
+  "findings": {}
+}

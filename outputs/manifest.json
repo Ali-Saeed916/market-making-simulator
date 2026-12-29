@@ -1,0 +1,171 @@
+{
+  "command": "python -m mmsim run all --out outputs",
+  "started_utc": "2026-11-16T20:09:57+00:00",
+  "runtime_seconds": 705.13,
+  "workers": 8,
+  "sessions_simulated": 42234,
+  "seeds": {
+    "first": 0,
+    "count_per_configuration": 200
+  },
+  "experiments": {
+    "calibrate": {
+      "runtime_seconds": 2.4,
+      "sessions_simulated": 30,
+      "findings": {
+        "k": 0.6479962484459274,
+        "mean_depth": 1.5968443301606108,
+        "mean_spread": 2.764066666666667,
+        "tracking_error_sd": 2.5857721087921584,
+        "one_sided_share": 0.0
+      }
+    },
+    "spread_sweep": {
+      "runtime_seconds": 39.98,
+      "sessions_simulated": 2400,
+      "findings": {
+        "best_half_spread": 1.5,
+        "pnl_by_half_spread": {
+          "0.5": 300.43086981421925,
+          "1.0": 638.9181511458777,
+          "1.5": 733.0686329803555,
+          "2.0": 673.3155240299334,
+          "2.5": 512.5882135149643,
+          "3.0": 402.81854791232195,
+          "4.0": 243.24999399116402,
+          "5.0": 129.9197714848099,
+          "6.0": 72.23189207862553,
+          "8.0": 18.28911129159409,
+          "10.0": 5.9812348292247774,
+          "14.0": 1.7064917954678822
+        }
+      }
+    },
+    "gamma_frontier": {
+      "runtime_seconds": 104.59,
+      "sessions_simulated": 6000,
+      "findings": {
+        "baseline": {
+          "mean": 673.3155240299334,
+          "std": 548.744092463996,
+          "sharpe": 1.2270118863723543
+        },
+        "best_sharpe": {
+          "InventorySkew": {
+            "gamma": 0.001,
+            "mean": 502.39575611655795,
+            "std": 83.12649219804788,
+            "sharpe": 6.043750227299451
+          },
+          "AvellanedaStoikov": {
+            "gamma": 0.001,
+            "mean": 526.8587688505445,
+            "std": 77.42250944094098,
+            "sharpe": 6.804981815429788
+          },
+          "AdaptiveAS (oracle)": {
+            "gamma": 0.001,
+            "mean": 493.305,
+            "std": 70.34225000437783,
+            "sharpe": 7.012926085948325
+          }
+        }
+      }
+    },
+    "informed_sweep": {
+      "runtime_seconds": 462.27,
+      "sessions_simulated": 28800,
+      "findings": {
+        "first_unprofitable_phi": {
+          "always trades": null,
+          "trades only at a profit": null
+        }
+      }
+    },
+    "jump_stress": {
+      "runtime_seconds": 54.1,
+      "sessions_simulated": 3200,
+      "findings": {
+        "p5_with_jump": {
+          "FixedSpread": -788.6980211917777,
+          "InventorySkew": 331.94524098469265,
+          "AvellanedaStoikov": 359.09436956017964,
+          "AdaptiveAS (oracle)": 342.95
+        },
+        "p5_without_jump": {
+          "FixedSpread": -223.83621474078373,
+          "InventorySkew": 371.90469087994353,
+          "AvellanedaStoikov": 410.3335798555185,
+          "AdaptiveAS (oracle)": 387.95
+        },
+        "mean_abs_inventory_before_jump": {
+          "FixedSpread": 13.6025,
+          "InventorySkew": 0.9375,
+          "AvellanedaStoikov": 0.845,
+          "AdaptiveAS (oracle)": 0.845
+        }
+      }
+    },
+    "estimation_cost": {
+      "runtime_seconds": 17.07,
+      "sessions_simulated": 800,
+      "findings": {
+        "oracle": {
+          "mean": 493.305,
+          "std": 70.34225000437783,
+          "sharpe": 7.012926085948325
+        },
+        "mean_diff_vs_oracle": {
+          "Online, prior = oracle": 42.88,
+          "Online, prior \u03c3\u00d72, k\u00f72": -60.1,
+          "Online, prior \u03c3\u00f72, k\u00d72": 85.6
+        },
+        "std_diff_vs_oracle": {
+          "Online, prior = oracle": 5.007325759784209,
+          "Online, prior \u03c3\u00d72, k\u00f72": -6.910230641898053,
+          "Online, prior \u03c3\u00f72, k\u00d72": 7.016250907393868
+        }
+      }
+    },
+    "comparison": {
+      "runtime_seconds": 19.54,
+      "sessions_simulated": 1000,
+      "findings": {
+        "pnl_mean": {
+          "FixedSpread": 673.3155240299334,
+          "InventorySkew": 502.39575611655795,
+          "AvellanedaStoikov": 526.8587688505445,
+          "AdaptiveAS (oracle)": 493.305,
+          "AdaptiveAS (online)": 536.185
+        },
+        "pnl_std": {
+          "FixedSpread": 548.744092463996,
+          "InventorySkew": 83.12649219804788,
+          "AvellanedaStoikov": 77.42250944094098,
+          "AdaptiveAS (oracle)": 70.34225000437783,
+          "AdaptiveAS (online)": 75.34957576416204
+        },
+        "sharpe": {
+          "FixedSpread": 1.2270118863723543,
+          "InventorySkew": 6.043750227299451,
+          "AvellanedaStoikov": 6.804981815429788,
+          "AdaptiveAS (oracle)": 7.012926085948325,
+          "AdaptiveAS (online)": 7.115965744494897
+        }
+      }
+    },
+    "showcase": {
+      "runtime_seconds": 2.13,
+      "sessions_simulated": 4,
+      "findings": {}
+    }
+  },
+  "environment": {
+    "mmsim": "1.0.0",
+    "python": "3.13.9",
+    "numpy": "2.3.5",
+    "pandas": "2.3.3",
+    "matplotlib": "3.10.6",
+    "platform": "Windows-11-10.0.26200-SP0"
+  }
+}

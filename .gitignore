@@ -1,0 +1,7 @@
+﻿__pycache__/
+.pytest_cache/
+*.pyc
+outputs_quick/
+
+# Raw per-run results (large; regenerate by running the experiments)
+outputs/**/runs.csv

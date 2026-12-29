@@ -1,0 +1,5 @@
+# Python 3.11 or newer. Nothing else is needed: no finance or backtesting libraries.
+numpy>=1.26
+pandas>=2.1
+matplotlib>=3.8
+pytest>=7.4
